@@ -1,0 +1,21 @@
+{
+  "name": "rag-esqueleto",
+  "version": "1.0.0",
+  "description": "Standalone RAG engine: Hybrid Dense+BM25+RRF+Voyage Rerank on pgvector",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "db:setup": "psql $DATABASE_URL -f sql/setup.sql"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2",
+    "ioredis": "^5",
+    "postgres": "^3"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5"
+  }
+}
